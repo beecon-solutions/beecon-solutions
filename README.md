@@ -9,11 +9,11 @@
 ![Base](https://img.shields.io/badge/Base-Kerala%2C%20India-F5A800?style=flat-square&labelColor=111111)
 ![Team](https://img.shields.io/badge/Founders-5-F5A800?style=flat-square&labelColor=111111)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-111111?style=flat-square&logo=github&logoColor=F5A800)](https://github.com/YOUR_GITHUB_PROFILE)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111111?style=flat-square&logo=linkedin&logoColor=F5A800)](https://linkedin.com/company/YOUR_LINKEDIN_PAGE)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-111111?style=flat-square&logo=instagram&logoColor=F5A800)](https://instagram.com/YOUR_INSTAGRAM_HANDLE)
-[![Website](https://img.shields.io/badge/Website-Visit-111111?style=flat-square&logo=googlechrome&logoColor=F5A800)](https://YOUR_WEBSITE_URL)
-[![Email](https://img.shields.io/badge/Email-Contact-111111?style=flat-square&logo=gmail&logoColor=F5A800)](mailto:YOUR_BUSINESS_EMAIL)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-111111?style=flat-square&logo=github&logoColor=F5A800)](https://github.com/beecon-solutions)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111111?style=flat-square&logo=linkedin&logoColor=F5A800)](https://www.linkedin.com/in/beecon-solutions/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-111111?style=flat-square&logo=instagram&logoColor=F5A800)](https://www.instagram.com/beecon_solutions/)
+[![Website](https://img.shields.io/badge/Website-Visit-111111?style=flat-square&logo=googlechrome&logoColor=F5A800)](https://beeconsolns.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-111111?style=flat-square&logo=gmail&logoColor=F5A800)](mailto:beeconsoln@gmail.com)
 
 </div>
 
@@ -54,7 +54,7 @@ We explore, design, and develop technology-driven solutions across different dom
 <a href="https://github.com/YOUR_GITHUB_PROFILE/quink"><img src="assets/card-quink.svg" alt="Quink: Print Automation Platform" width="100%" /></a>
 </td>
 <td width="50%" align="center">
-<a href="mailto:YOUR_BUSINESS_EMAIL"><img src="assets/card-collab.svg" alt="Open to Collaboration" width="100%" /></a>
+<a href="mailto:beeconsoln@gmail.com"><img src="assets/card-collab.svg" alt="Open to Collaboration" width="100%" /></a>
 </td>
 </tr>
 </table>
